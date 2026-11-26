@@ -84,9 +84,9 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "gary-ghosts",
-    title: "Gary Ghosts",
-    year: "2027 (future)",
-    kind: "Future project",
+    title: "Gary Ghosts V2",
+    year: "2026",
+    kind: "Holiday 2026",
     summary:
       "Goldie returns with the Gary Ghosts. Gary Ghosts are based on the childhood act of pretending to be a ghost by throwing a sheet over your head. Let this collection take you back to your childhood and bring you happiness. Gary Ghosts are apart of the Scary Garys family.",
     image: "/art/garyghost.png",
